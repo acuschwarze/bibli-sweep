@@ -1,168 +1,37 @@
-import sys, warnings
+import sys, time, warnings
 import re, csv
-import argparse
-from typing import List, Tuple, Set, Optional, Dict
+import argparse, logging, requests
 import bibtexparser
-from bibtex_parser import parse_bibtex_entries, extract_entry_key
-from bibtexparser.bwriter import BibTexWriter
-from bibtexparser.bibdatabase import BibDatabase
-import logging
+from typing import List, Tuple, Set, Optional, Dict
+#from bibtex_parser import parse_bibtex_entries, extract_entry_key
+#from bibtexparser.bwriter import BibTexWriter
+#from bibtexparser.bibdatabase import BibDatabase
 from difflib import SequenceMatcher
 
 
-def process_field_value(value: str, should_have_braces: bool) -> str:
+def line_set_from_file(filepath: str) -> Set[str]:
     """
-    Process a field value to add or remove outer braces.
+    Load reference phrases from a text file (one phrase per line).
     
     Args:
-        value: The field value to process
-        should_have_braces: True if braces should be added, False if they should be removed
-    
+        filepath: Path to the reference phrases file
+        
     Returns:
-        The processed value
+        Set of reference phrases with normalized whitespace
     """
-    # Strip leading/trailing whitespace
-    value = value.strip()
-    
-    # Check if value already has outer braces
-    has_outer_braces = (value.startswith('{') and value.endswith('}'))
-    
-    if should_have_braces and not has_outer_braces:
-        # Add braces if they should be there but aren't
-        return '{' + value + '}'
-    elif not should_have_braces and has_outer_braces:
-        # Remove outer braces if they shouldn't be there but are
-        # Make sure we're not removing braces from nested content
-        inner_content = value[1:-1]
-        # Check if removing these braces would break the structure
-        # (e.g., if there are unmatched braces inside)
-        brace_count = 0
-        for char in inner_content:
-            if char == '{':
-                brace_count += 1
-            elif char == '}':
-                brace_count -= 1
-        if brace_count == 0:  # Safe to remove outer braces
-            return inner_content
-    
-    return value
+    phrases = set()
+    try:
+        with open(filepath, 'r', encoding='utf-8') as f:
+            for line in f:
+                phrase = line.strip()
+                if phrase:  # Skip empty lines
+                    phrases.add(phrase)
+    except FileNotFoundError:
+        print(f"Warning: Reference file '{filepath}' not found. Using empty reference set.")
+    return phrases
 
 
-def format_bibtex_entry(entry_type: str, entry_content: str) -> str:
-    """
-    Process a single BibTeX entry according to the formatting rules.
-    
-    Args:
-        entry_type: The type of the entry (e.g., 'article', 'book')
-        entry_content: The full content of the entry
-    
-    Returns:
-        The processed entry content
-    """
-    # Fields that should always have outer braces
-    always_braced = {'booktitle', 'journal', 'publisher', 'address'}
-    
-    # Fields that should never have outer braces
-    never_braced = {'pages', 'volume', 'number'}
-    
-    # Determine if this is a book-type entry
-    book_types = {'book', 'inbook', 'incollection', 'booklet'}
-    is_book = entry_type in book_types
-    
-    # Determine if this is an article-type entry
-    is_article = entry_type == 'article'
-    
-    # Process the entry line by line
-    lines = entry_content.split('\n')
-    processed_lines = []
-    
-    for line in lines:
-        # Check if this line contains a field assignment
-        field_match = re.match(r'(\s*)(\w+)\s*=\s*(.+?)(\s*,?\s*)$', line)
-        
-        if field_match:
-            indent = field_match.group(1)
-            field_name = field_match.group(2).lower()
-            field_value = field_match.group(3)
-            trailing = field_match.group(4)
-            
-            # Determine if this field should have braces
-            should_have_braces = False
-            
-            if field_name in always_braced:
-                should_have_braces = True
-            elif field_name in never_braced:
-                should_have_braces = False
-            elif field_name == 'title':
-                if is_book:
-                    should_have_braces = True
-                elif is_article:
-                    should_have_braces = False
-                else:
-                    # For other entry types, leave title as is
-                    processed_lines.append(line)
-                    continue
-            else:
-                # For other fields, leave as is
-                processed_lines.append(line)
-                continue
-            
-            # Process the field value
-            processed_value = process_field_value(field_value, should_have_braces)
-            
-            # Reconstruct the line
-            processed_line = f"{indent}{field_name} = {processed_value}{trailing}"
-            processed_lines.append(processed_line)
-        else:
-            # Not a field line, keep as is
-            processed_lines.append(line)
-    
-    return '\n'.join(processed_lines)
-
-
-def format_bibliography(input_file: str, output_file: str):
-    """
-    Format a BibTeX file according to the specified rules.
-    
-    Args:
-        input_file: Path to the input BibTeX file
-        output_file: Path to the output file (if None, overwrites input file)
-    """
-    
-    content = read_bibliography(input_file)
-
-    # Parse the BibTeX entries
-    entries = parse_bibtex_entries(content)
-    
-    if not entries:
-        print("No BibTeX entries found in the file.")
-        return
-    
-    # Process each entry
-    processed_content = content
-    offset = 0
-    
-    for entry_type, entry_content, start_pos, end_pos in entries:
-        # Process the entry
-        processed_entry = format_bibtex_entry(entry_type, entry_content)
-        
-        # Replace in the content (accounting for offset from previous replacements)
-        adjusted_start = start_pos + offset
-        adjusted_end = end_pos + offset
-        
-        processed_content = (
-            processed_content[:adjusted_start] + 
-            processed_entry + 
-            processed_content[adjusted_end:]
-        )
-        
-        # Update offset for next replacement
-        offset += len(processed_entry) - (end_pos - start_pos)
-
-    write_bibliography(output_file, processed_content)
-
-
-class Bibliography(str):
+class Bibliography():
     
     def __init__(self, input_file : str = '', content : str = '', 
                 instant_load : bool = True, parse_entries : bool = True
@@ -357,16 +226,147 @@ class Bibliography(str):
         return updated_count
     
 
+    def capitalize(self, fields=None, 
+            report_file='unmatched_protected_names.txt',
+            reference_file='phrases-reference.txt', ):
+        """
+        Process a BibTeX file to adjust formatting and capitalization.
+        
+        Args:
+            input_file: Path to input BibTeX file
+            output_file: Path to output BibTeX file
+            reference_file: Path to reference phrases text file
+            report_file: Path to output TSV report file
+        """
 
+        # set capitalizable fields if none given
+        if fields is None:
+            fields = {'title', 'booktitle', 'journal', 'publisher', 'address'}
+
+        # Load reference phrases
+        reference_phrases = line_set_from_file(reference_file)
+                
+        # Process entries and collect unmatched phrases
+        unmatched_phrases = []
+        processed_content = self.content
+        offset = 0
+        
+        for entry in self.entries: 
+            # Process capitalizable fields
+            for field_name in fields:
+                if field_name in entry.keys():
+                    unmatched_phrases += entry.capitalize(field_name, reference_phrases) 
+
+        # TODO                
+        # Write unmatched phrases report
+        if unmatched_phrases:
+            with open(report_file, 'w', newline='', encoding='utf-8') as f:
+                writer = csv.DictWriter(f, 
+                                    fieldnames=['phrase', 'field_content', 
+                                                'field_name', 'entry_key'],
+                                    delimiter='\t')
+                writer.writeheader()
+                writer.writerows(unmatched_phrases)
+            print(f"Found {len(unmatched_phrases)} unmatched phrases. Report saved to {report_file}")
+        else:
+            print("No unmatched phrases found")
+            # Create empty report file
+            with open(report_file, 'w', newline='', encoding='utf-8') as f:
+                writer = csv.DictWriter(f, 
+                                    fieldnames=['phrase', 'field_content', 
+                                                'field_name', 'entry_key'],
+                                    delimiter='\t')
+                writer.writeheader()
+
+
+    def format_fields(self,
+        always_braced = {'booktitle', 'journal', 'publisher', 'address'},
+        never_braced = {'pages', 'volume', 'number'},
+        book_types = {'book', 'inbook', 'incollection', 'booklet'}
+        ):
+        """
+        Format a BibTeX file according to the specified rules.
+        
+        Args:
+            input_file: Path to the input BibTeX file
+            output_file: Path to the output file (if None, overwrites input file)
+        """
+
+        for entry in self.entries:
+            # Process the entry
+            entry.format_fields(always_braced=always_braced, 
+                                never_braced=never_braced, 
+                                book_types=book_types)
+            
+
+    def check_completeness(self) -> None:
+        """
+        Validate and clean a BibTeX file.
+        
+        Args:
+            input_file: Path to input BibTeX file
+            output_file: Optional path to output cleaned BibTeX file
+            
+        Returns:
+            List of entries with missing necessary fields
+        """
+        # Reset tracking lists
+        #missing_fields_entries = []
+        #warnings_list = []
+                
+        print(f"\nValidating {len(self.entries)} entries'...")
+        print("=" * 60)
+        
+        # Validate and clean each entry
+        #cleaned_entries = []
+        for entry in self.entries:
+            entry.validate()
+
+
+    def remove_unnecessary_fields(self):
+        pass
 
 
 class BibliographyEntry(Dict):
+
+    requirements = {
+        'article': {
+            'necessary': {'author', 'year', 'title', 'journal', 'volume'},
+            'optional': {'pages', 'number', 'month', 'doi'},
+            'unnecessary': {'issn', 'langid', 'abstract', 'urldate', 'publisher', 'address'}
+        },
+        'book': {
+            'necessary': {'author', 'year', 'title', 'publisher', 'address'},
+            'optional': {'pages', 'number', 'month', 'doi', 'url'},
+            'unnecessary': {'issn', 'langid', 'abstract', 'urldate'}
+        },
+        'inbook': {
+            'necessary': {'author', 'year', 'title', 'editor', 'booktitle', 'publisher', 'address'},
+            'optional': {'pages', 'number', 'month', 'doi', 'url'},
+            'unnecessary': {'issn', 'langid', 'abstract', 'urldate'}
+        },
+        'incollection': {
+            'necessary': {'author', 'year', 'title', 'editor', 'booktitle', 'publisher', 'address'},
+            'optional': {'pages', 'number', 'month', 'doi', 'url'},
+            'unnecessary': {'issn', 'langid', 'abstract', 'urldate'}
+        },
+        'inproceedings': {
+            'necessary': {'author', 'year', 'title', 'editor', 'booktitle', 'publisher', 'address'},
+            'optional': {'pages', 'number', 'month', 'doi', 'url'},
+            'unnecessary': {'issn', 'langid', 'abstract', 'urldate'}
+        },
+        'misc': {
+            'necessary': {'title', 'url', 'urldate'},
+            'optional': {'author', 'note', 'year', 'month', 'doi', 'publisher', 'editor', 'pages'},
+            'unnecessary': set()  # No specifically unnecessary fields defined for misc
+        }
+    }
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
 
 
-    def write(self):
+    def write(self) -> str:
         """
         Convert a dictionary to a BibTeX bibliography entry string.
         
@@ -528,7 +528,164 @@ class BibliographyEntry(Dict):
         if 'URL' in crossref_item:
             self['url'] = crossref_item['URL']
 
+
+    def capitalize(self, field_name, reference_phrases: Set[str]) -> List:
+        """
+        Process a field value: apply title case and handle braced phrases.
         
+        Args:
+            field_value: The original field value
+            reference_phrases: Set of reference phrases
+            field_name: Name of the field being processed
+            entry_key: Key of the bibliography entry
+            unmatched_phrases: List to collect unmatched phrases
+            
+        Returns:
+            Processed field value
+        """
+        # First apply title_case to the entire field
+        processed_value = FieldValue(self[field_name])
+        processed_value.title_case()
+        
+        # Find and process double-braced phrases
+        braced_phrases = processed_value.find_braced_phrases()
+        
+        unmatched_phrases = []
+        # Process phrases from end to beginning to maintain positions
+        for phrase_with_braces, start, end in reversed(braced_phrases):
+            # Extract the phrase content (without braces)
+            phrase_content = phrase_with_braces[2:-2]
+            
+            # Normalize for comparison
+            normalized = FieldValue(phrase_content).normalized_string()
+            
+            # Find matching reference phrase (case-insensitive)
+            matched = False
+            for ref_phrase in reference_phrases:
+                if FieldValue(ref_phrase).normalized_string() == normalized:
+                    # Replace with reference phrase (preserving braces)
+                    new_phrase = '{{' + ref_phrase.rstrip() + '}}'
+                    processed_value.str = (processed_value.str[:start] + 
+                        new_phrase + processed_value.str[end:])
+                    matched = True
+                    break
+            
+            if not matched:
+                # Add to unmatched phrases table
+                unmatched_phrases.append({
+                    'phrase': phrase_content,
+                    'field_content': self[field_name],
+                    'field_name': field_name,
+                    'entry_key': self['ID']
+                })
+        
+        self[field_name] = processed_value
+
+        return unmatched_phrases   
+        
+
+    def format_fields(self,
+        always_braced = {'booktitle', 'journal', 'publisher', 'address'},
+        never_braced = {'pages', 'volume', 'number'},
+        book_types = {'book', 'inbook', 'incollection', 'booklet'}
+        ):
+            
+        # Determine if this is a book-type entry
+        is_book = self['ENTRYTYPE'] in book_types
+        
+        # Determine if this is an article-type entry
+        is_article = self['ENTRYTYPE'] == 'article'
+
+        for k in self.keys():
+                    
+            # Determine if this field should have braces
+            should_have_braces = False
+                    
+            if k in always_braced:
+                should_have_braces = True
+            elif k in never_braced:
+                should_have_braces = False
+            elif k == 'title':
+                if is_book:
+                    should_have_braces = True
+                elif is_article:
+                    should_have_braces = False
+                else:
+                    continue
+            else:
+                continue
+                    
+            # Process the field value
+            value = FieldValue(self[k])
+            value.set_braces(should_have_braces)
+            self[k] = value.str
+    
+
+    def validate(self, remove_unnecessary_fields=False) -> None:
+        """
+        Validate a single BibTeX entry.
+        
+        Args:
+            entry: Dictionary representing a BibTeX entry
+            
+        Returns:
+            Cleaned entry dictionary with unnecessary fields removed
+        """
+        entry_type = self.get('ENTRYTYPE', '').lower()
+        entry_key = self.get('ID', 'unknown')
+        
+        # Get requirements for this entry type
+        requirements = BibliographyEntry.requirements[entry_type]
+        
+        if requirements is None:
+            warning_msg = f"Unknown entry type '{entry_type}' for entry '{entry_key}'"
+            warnings.warn(warning_msg)
+            #self.warnings_list.append(warning_msg)
+            #return entry
+        
+        necessary = requirements['necessary']
+        optional = requirements['optional']
+        allowed = necessary + optional
+        unnecessary = requirements['unnecessary']
+        
+        # Get all fields in the entry (excluding ENTRYTYPE and ID)
+        entry_fields = set(k.lower() for k in self.keys() 
+                          if k not in ['ENTRYTYPE', 'ID'])
+        
+        # Check for missing necessary fields
+        missing = necessary - entry_fields
+        if missing:
+            #missing_fields_entries.append({
+            #    'key': entry_key,
+            #    'type': entry_type,
+            #    'missing_fields': list(missing)
+            #})
+            print(f"Entry '{entry_key}' ({entry_type}) missing necessary fields: {', '.join(missing)}")
+                
+        if remove_unnecessary_fields:
+
+            # Process each field
+            for field, value in self.items():
+
+                if field in ['ENTRYTYPE', 'ID']:
+                    continue
+                
+                field_lower = field.lower()
+            
+                if field_lower in unnecessary:
+                    # Remove unnecessary field
+                    warning_msg = f"Removing unnecessary field '{field}' from entry '{entry_key}' ({entry_type})"
+                    print(warning_msg)
+                    del self[field]
+                    continue
+
+                elif field_lower not in allowed:
+                    # Unknown field - raise warning
+                    warning_msg = f"Unknown field '{field}' in entry '{entry_key}' ({entry_type}) - not in necessary, optional, or unnecessary lists"
+                    warnings.warn(warning_msg)
+                    #warnings_list.append(warning_msg)
+    
+
 class FieldValue():
 
     def __init__(self, str : str = '') -> None:
@@ -539,13 +696,19 @@ class FieldValue():
         return self.str
 
 
-    def normalized_string(self):
+    def normalized_string(self, remove_braces=False) -> str:
         """Normalize string for comparison"""
 
-        # Remove special characters, convert to lowercase
-        s = re.sub(r'[^\w\s]', '', (self.get_string()).lower())
+        # Remove outer double braces if present
+        value = (self.str).rstrip()
+        if value.startswith('{') and value.endswith('}'):
+            value = value[1:-1]
 
-        return ' '.join(s.split())
+        # Remove special characters, convert to lowercase
+        s = re.sub(r'[^\w\s]', '', value.rstrip().lower())
+        s_normalized = ' '.join(s.split())
+
+        return s_normalized
 
 
     def is_fuzzy_match(self, second_value, threshold=0.9):
@@ -635,7 +798,7 @@ class FieldValue():
             'vs', 'vs.', 'v', 'v.'
         }
         
-        if str(self) == '':
+        if self.str == '':
             pass
         
         # Find and preserve all {{}} sections
@@ -648,7 +811,7 @@ class FieldValue():
             brace_sections.append(match.group(0))
             return brace_placeholder.format(len(brace_sections) - 1)
         
-        working_title = re.sub(brace_pattern, extract_braces, str(self))
+        working_title = re.sub(brace_pattern, extract_braces, self.str)
         
         # Define punctuation that triggers capitalization of next word
         # Including LaTeX em-dash and en-dash
@@ -670,13 +833,15 @@ class FieldValue():
             for marker in segment_markers:
                 if word.endswith(marker) or word == marker:
                     # Process current segment
-                    segments.append(process_segment(current_segment, minor_words, True))
+                    segments.append(FieldValue.process_segment(
+                        current_segment, minor_words, True))
                     current_segment = []
                     break
         
         # Process any remaining segment
         if current_segment:
-            segments.append(process_segment(current_segment, minor_words, False))
+            segments.append(FieldValue.process_segment(
+                current_segment, minor_words, False))
         
         # Join all segments
         result = ' '.join(segments)
@@ -688,6 +853,57 @@ class FieldValue():
         self.str = result
 
 
+    def find_braced_phrases(self) -> List[Tuple[str, int, int]]:
+        """
+        Find all double-braced phrases in text.
+        
+        Returns:
+            List of (phrase_with_braces, start_pos, end_pos)
+        """
+        phrases = []
+        pattern = r'\{\{([^}]*)\}\}'
+        for match in re.finditer(pattern, self.str):
+            phrases.append((match.group(0), match.start(), match.end()))
+        return phrases
+
+    
+    def set_braces(self, should_have_braces: bool) -> None:
+        """
+        Process a field value to add or remove outer braces.
+        
+        Args:
+            value: The field value to process
+            should_have_braces: True if braces should be added, False if they should be removed
+        
+        Returns:
+            The processed value
+        """
+        # Strip leading/trailing whitespace
+        value = (self.str).strip()
+        
+        # Check if value already has outer braces
+        has_outer_braces = (value.startswith('{') and value.endswith('}'))
+        
+        if should_have_braces and not has_outer_braces:
+            # Add braces if they should be there but aren't
+            self.str =  '{' + value + '}'
+        elif not should_have_braces and has_outer_braces:
+            # Remove outer braces if they shouldn't be there but are
+            # Make sure we're not removing braces from nested content
+            inner_content = value[1:-1]
+            # Check if removing these braces would break the structure
+            # (e.g., if there are unmatched braces inside)
+            brace_count = 0
+            for char in inner_content:
+                if char == '{':
+                    brace_count += 1
+                elif char == '}':
+                    brace_count -= 1
+            if brace_count == 0:  # Safe to remove outer braces
+                self.str = inner_content
+
+
+    @staticmethod
     def process_segment(words, minor_words, force_first_cap_next=False):
         """
         Process a segment of words according to title case rules.
@@ -731,20 +947,21 @@ class FieldValue():
                 result.append(word)
             # First word is always capitalized
             elif i == 0:
-                result.append(capitalize_word(clean_word) + trailing_punct)
+                result.append(FieldValue.capitalize_word(clean_word) + trailing_punct)
             # Last word is always capitalized
             elif i == len(words) - 1:
-                result.append(capitalize_word(clean_word) + trailing_punct)
+                result.append(FieldValue.capitalize_word(clean_word) + trailing_punct)
             # Check if it's a minor word
             elif clean_word.lower() in minor_words:
                 result.append(clean_word.lower() + trailing_punct)
             # Capitalize major words
             else:
-                result.append(capitalize_word(clean_word) + trailing_punct)
+                result.append(FieldValue.capitalize_word(clean_word) + trailing_punct)
         
         return ' '.join(result)
 
 
+    @staticmethod
     def capitalize_word(word):
         """
         Capitalize a word while preserving internal capitalization patterns.
@@ -754,12 +971,13 @@ class FieldValue():
             word (str): The word to capitalize
             
         Returns:
-            str: The capitalized word
+            str: The capitalized wordself.__class__
         """
         # Handle hyphenated words
         if '-' in word and not word.startswith('-'):
             parts = word.split('-')
-            return '-'.join(capitalize_word(part) if part else part for part in parts)
+            return '-'.join(FieldValue.capitalize_word(part) 
+                            if part else part for part in parts)
         
         # Handle words with apostrophes (like don't, it's)
         if "'" in word and len(word) > 1:
@@ -772,6 +990,66 @@ class FieldValue():
         # Standard capitalization
         return word.capitalize()
 
+
+# Crossref API functions
+class CrossrefClient:
+    """Client for interacting with Crossref API"""
+    
+    BASE_URL = "https://api.crossref.org/works"
+    HEADERS = {'User-Agent': 'BibTeX-Updater/1.0 (mailto:your-email@example.com)'}
+    
+    def __init__(self, delay=1.0):
+        """Initialize client with rate limiting delay"""
+        self.delay = delay
+        self.logger = logging.getLogger('bibtex_updater')
+    
+    def search_by_title_author(self, title, first_author=None, all_authors=None, year=None):
+        """Search Crossref by title and optionally author(s) and year"""
+        params = {
+            'query.bibliographic': title,
+            'rows': 20  # Get more results for better matching
+        }
+        
+        if first_author:
+            params['query.author'] = first_author
+        
+        try:
+            time.sleep(self.delay)  # Rate limiting
+            response = requests.get(self.BASE_URL, params=params, headers=self.HEADERS)
+            response.raise_for_status()
+            data = response.json()
+            
+            if data['message']['total-results'] == 0:
+                return []
+            
+            results = []
+            for item in data['message']['items']:
+                # Filter by year if provided
+                if year and 'published-print' in item:
+                    pub_year = item['published-print']['date-parts'][0][0]
+                    if str(pub_year) != str(year):
+                        continue
+                
+                results.append(item)
+            
+            return results
+            
+        except Exception as e:
+            self.logger.error(f"Crossref API error: {e}")
+            return []
+    
+    def get_by_doi(self, doi):
+        """Get metadata by DOI"""
+        try:
+            time.sleep(self.delay)
+            url = f"{self.BASE_URL}/{doi}"
+            response = requests.get(url, headers=self.HEADERS)
+            response.raise_for_status()
+            return response.json()['message']
+        except Exception as e:
+            self.logger.error(f"Error fetching DOI {doi}: {e}")
+            return None
+        
 
 def main():
     """
@@ -828,9 +1106,10 @@ def main():
     bibliography = Bibliography()
     bibliography.read_from_file(input_file_with_ext)
 
+    client = None
     if args.update_preprints or args.add_dois:
         # set up crossref client
-        client = [] # TODO
+        client = CrossrefClient(delay=args.delay)
 
     if args.update_preprints:
         # Update preprints with journal articles if found on CrossRef
@@ -852,7 +1131,10 @@ def main():
 
     if args.capitalize:
         # Capitalize title, publisher, and address fields
-        bibliography.capitalize_titles()
+        report_file = input_file_without_ext + '_unmatched_protected_names.txt'
+        bibliography.capitalize(
+            reference_file='phrases-reference.txt',
+            report_file=report_file)
         if args.versions:
             bibliography.write(input_file_without_ext+'_caps.bib')
 
