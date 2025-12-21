@@ -299,8 +299,18 @@ class Bibliography():
 
 class BibliographyEntry(Dict[str,str]):
 
+    # Load entry requirements
     with open('entry-requirements.json', 'r') as file:
-        requirements = json.load(file)
+        requirements_json = json.load(file)
+
+    # Convert all lists back to sets
+    requirements = {
+        entry_type: {
+            category: set(fields)
+            for category, fields in categories.items()
+        }
+        for entry_type, categories in requirements_json.items()
+    }
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -1123,11 +1133,13 @@ def main():
                         help='Path to directory in which output files should be saved')
     args = parser.parse_args()
 
+    # split input path from input file
+    input_path, input_file = os.path.split(args.input_file)
     # get input file name with and without extension
-    if args.input_file[-4:] == '.bib':
-        input_file_without_ext = args.input_file[:-4]
-    else:
-        input_file_without_ext = args.input_file
+    input_file_without_ext = input_file
+    if len(input_file) > 4:
+        if input_file[-4:] == '.bib':
+            input_file_without_ext = input_file[:-4]
     input_file_with_ext = input_file_without_ext + '.bib'
 
     # get output filename
@@ -1141,7 +1153,7 @@ def main():
     
     # read bibliography
     bibliography = Bibliography()
-    bibliography.read_from_file(input_file=input_file_with_ext)
+    bibliography.read_from_file(input_file=os.path.join(input_path, input_file_with_ext))
 
     client = None
     if args.update_preprints or args.dois:

@@ -60,7 +60,7 @@ python main.py <input_file> [options]
 ### Quick Test Command
 
 ```bash
-python main.py test --output-path output_files -bcdrstuv > output_files/out.txt
+python main.py input_files/test --output-path output_files -bcdrstuv > output_files/out.txt
 ```
 
 This runs all processing options on `test.bib` (or `test`), saves outputs to `output_files/`, saves intermediate versions, and logs output to `out.txt`.
