@@ -71,7 +71,7 @@ def process_field_value(field_value: str, reference_phrases: Set[str],
     Process a field value: apply title case and handle braced phrases.
     
     Args:
-        field_value: The original field value
+        field_value: The original field value (as a string)
         reference_phrases: Set of reference phrases
         field_name: Name of the field being processed
         entry_key: Key of the bibliography entry
@@ -82,7 +82,7 @@ def process_field_value(field_value: str, reference_phrases: Set[str],
     """
     # First apply title_case to the entire field
     processed_value = title_case(field_value)
-    
+
     # Find and process double-braced phrases
     braced_phrases = find_braced_phrases(processed_value)
     

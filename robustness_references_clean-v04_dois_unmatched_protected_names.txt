@@ -1,0 +1,390 @@
+phrase	field_content	field_name	entry_key
+Uhlenbeck	Survival Models Based on the {{Ornstein}}\textendash{{Uhlenbeck}} Process	title	Aalen2004
+Ornstein	Survival Models Based on the {{Ornstein}}\textendash{{Uhlenbeck}} Process	title	Aalen2004
+Robustness	Brain Networks Under Attack: {{Robustness}} Properties and the Impact of Lesions	title	Aerts2016
+microRNAs	Evidence for the Relationship Between the Regulatory Effects of {{microRNAs}} and Attack Robustness of Biological Networks	title	Ahmadi2015
+North American	Structural Vulnerability of the {{North American}} Power Grid	title	Albert2004
+Theory	Network Motifs: {{Theory}} and Experimental Approaches	title	Alon2007
+A	Complexity, Uncertainty and Systemic Risk: {{A}} Survey	title	Altar2015
+C3NET	Differential {{C3NET}} Reveals Disease Networks of Direct Physical Interactions	title	Altay2011
+Are	Network Pharmacology for Cancer Drug Discovery: {{Are}} We There Yet?	title	Azmi2012
+Rose	Combined Effect of Chemical and Electrical Synapses in {{Hindmarsh}}\textendash{{Rose}} Neural Networks on Synchronization and the Rate of Information	title	Baptista2010
+Hindmarsh	Combined Effect of Chemical and Electrical Synapses in {{Hindmarsh}}\textendash{{Rose}} Neural Networks on Synchronization and the Rate of Information	title	Baptista2010
+Gaussian	Granger Causality and Transfer Entropy Are Equivalent for {{Gaussian}} Variables	title	Barnett2009a
+A	Neural Complexity: {{A}} Graph Theoretic Interpretation	title	Barnett2011
+The	Quantifying the Connectivity of a Network: {{The}} Network Correlation Function Method	title	Barzel2009
+A	Identifying Influential Spreaders in Complex Multilayer Networks: {{A}} Centrality Perspective	title	Basaras2017
+Structure	Networks Beyond Pairwise Interactions: {{Structure}} and Dynamics	title	Battiston2020
+Mining	{{PathFinder}}: {{Mining}} Signal Transduction Pathway Segments from Protein-Protein Interaction Networks	title	Bebek2007
+PathFinder	{{PathFinder}}: {{Mining}} Signal Transduction Pathway Segments from Protein-Protein Interaction Networks	title	Bebek2007
+Cell	Positive Feedback in Eukaryotic Gene Networks: {{Cell}} Differentiation by Graded to Binary Response Conversion	title	Becskei2001
+A	Where the Risks Lie: {{A}} Survey on Systemic Risk	title	Benoit2017
+Toward	Community Resilience: {{Toward}} an Integrated Approach	title	Berkes2013
+The	Resilience: {{The}} Concept, a Literature Review and Future Directions	title	Bhamra2011
+Entropy	Statistical Mechanics of Multiplex Networks: {{Entropy}} and Overlap	title	Bianconi2013
+A	Towards Supply Chain Resilience with Additive Manufacturing: {{A}} Bibliometric Survey	title	Bouchenine2023
+A	Wiener\textendash{{Granger}} Causality: {{A}} Well Established Methodology	title	Bressler2011
+Nerve	The Statistical Mechanics of Complex Signaling Networks: {{Nerve}} Growth Factor Signaling	title	Brown2004
+A	Network Models of Financial Systemic Risk: {{A}} Review	title	Caccioli2018
+Gaussian	Law of Log Determinant of Sample Covariance Matrix and Optimal Estimation of Differential Entropy for High-Dimensional {{Gaussian}} Distributions	title	Cai2015
+Percolation	Network Robustness and Fragility: {{Percolation}} on Random Graphs	title	Callaway2000
+Spanish	On the Robustness of {{Spanish}} Telecommunication Networks	title	Cardenas2010
+A	Highly Optimized Tolerance: {{A}} Mechanism for Power Laws in Designed Systems	title	Carlson1999
+Robustness	Highly Optimized Tolerance: {{Robustness}} and Design in Complex Systems	title	Carlson2000
+Ethiopia	Informal Lending Networks in Rural {{Ethiopia}}	title	Caudell2015
+BioGRID	The {{BioGRID}} Interaction Database: 2015 Update	title	Chatr-Aryamontri2015
+Gaussian	Condition Numbers of {{Gaussian}} Random Matrices	title	Chen2005
+A	Robustness of Interdependent Power Grids and Communication Networks: {{A}} Complex Network Perspective	title	Chen2017
+The	Robustness and Stability of Enterprise Intranet Social Networks: {{The}} Impact of Moderators	title	Colladon2017
+Ornstein--Uhlenbeck	Multiple {{Ornstein--Uhlenbeck}} Processes for Maritime Traffic Graph Representation	title	Coscia2018
+Dimensions	Beyond Answers: {{Dimensions}} of the Advice Network	title	Cross2001
+A	Structure and Dynamics of Molecular Networks: {{A}} Novel Paradigm of Drug Discovery: {{A}} Comprehensive Review	title	Csermely2013
+A	Structure and Dynamics of Molecular Networks: {{A}} Novel Paradigm of Drug Discovery: {{A}} Comprehensive Review	title	Csermely2013
+Architecture	Unravelling {{Darwin}}'s Entangled Bank: {{Architecture}} and Robustness of Mutualistic Networks with Multiple Interaction Types	title	Dattilo2016
+Darwin	Unravelling {{Darwin}}'s Entangled Bank: {{Architecture}} and Robustness of Mutualistic Networks with Multiple Interaction Types	title	Dattilo2016
+Calmodulin	Isolation of the Yeast Calmodulin Gene: {{Calmodulin}} Is an Essential Protein	title	Davis1986
+Parkinson	Molecular Pathways of Neurodegeneration in {{Parkinson}}'s Disease	title	Dawson2003
+Randic	Estimating Graph Robustness Through the {{Randic}} Index	title	DeMeo2018
+An	Robustness and Network Evolution \textemdash{} {{An}} Entropic Principle	title	Demetrius2005
+Estimation	Statistical Mechanics of Networks: {{Estimation}} and Uncertainty	title	Desmarais2012
+Indian	An Approach to Function Annotation for Proteins of Unknown Function ({{PUFs}}) in the Transcriptome of {{Indian}} Mulberry	title	Dhanyalakshmi2016
+PUFs	An Approach to Function Annotation for Proteins of Unknown Function ({{PUFs}}) in the Transcriptome of {{Indian}} Mulberry	title	Dhanyalakshmi2016
+Robustness	Consequences of Complexity within Biological Networks: {{Robustness}} and Health, or Vulnerability and Disease	title	Dipple2001
+A	Tracking Network Dynamics: {{A}} Survey Using Graph Distances	title	Donnat2018
+Internet	The ``Robust yet Fragile'' Nature of the {{Internet}}	title	Doyle2005
+Robustness	Network Structure and Biodiversity Loss in Food Webs: {{Robustness}} Increases with Connectance	title	Dunne2002
+Comparing	Robustness in Scale-Free Networks: {{Comparing}} Directed and Undirected Networks	title	Emmert-Streib2008
+Functional	Information Processing in the Transcriptional Regulatory Network of Yeast: {{Functional}} Robustness	title	Emmert2009
+DomiRank	{{DomiRank}} Centrality: Revealing Structural Fragility of Complex Networks via Node Dominance	title	Engsig2023
+The	Network Robustness to Targeted Attacks. {{The}} Interplay of Expansibility and Degree Distribution	title	Estrada2006
+The	Food Webs Robustness to Biodiversity Loss: {{The}} Roles of Connectance, Expansibility and Degree Distribution	title	Estrada2007
+China	Robustness Measure of {{China}}'s Railway Network Topology Using Relative Entropy	title	Feng2013
+Italy	Vulnerability and Robustness of Interdependent Transport Networks in North-Western {{Italy}}	title	Ferrari2023
+A	Centrality in Valued Graphs: {{A}} Measure of Betweenness Based on Network Flow	title	Freeman1991
+MAPK	Strong Negative Feedback from {{Erk}} to {{Raf}} Confers Robustness to {{MAPK}} Signalling	title	Fritsche-Guenther2011
+Raf	Strong Negative Feedback from {{Erk}} to {{Raf}} Confers Robustness to {{MAPK}} Signalling	title	Fritsche-Guenther2011
+Erk	Strong Negative Feedback from {{Erk}} to {{Raf}} Confers Robustness to {{MAPK}} Signalling	title	Fritsche-Guenther2011
+Boolean	Understand Ecosystem Regime Shifts by Modelling Ecosystem Development Using {{Boolean}} Networks	title	Gaucherel2017
+Literature	Resilience of Civil Infrastructure Systems: {{Literature}} Review for Improved Asset Management	title	Gay2013
+PageRank	{{PageRank}} beyond the {W}eb	title	Gleich2015
+Uhlenbeck	Characterising the Nonequilibrium Stationary States of {{Ornstein}}\textendash{{Uhlenbeck}} Processes	title	Godreche2018
+Ornstein	Characterising the Nonequilibrium Stationary States of {{Ornstein}}\textendash{{Uhlenbeck}} Processes	title	Godreche2018
+{\emph{or	A Maximum Entropy Approach to Estimation and Inference in Dynamic Models {{{\emph{or}}}} Counting Fish in the Sea Using Maximum Entropy	title	Golan1996
+Application	Deconstruction and Dynamical Robustness of Regulatory Networks: {{Application}} to the Yeast Cell Cycle Networks	title	Goles2013
+Protein	Chapter 4: {{Protein}} Interactions and Disease	title	Gonzalez2012
+Wishart	The Distribution of the Determinant of a Complex {{Wishart}} Distributed Matrix	title	Goodman1963
+A	Adaptive Coevolutionary Networks: {{A}} Review	title	Gross2007
+Reliability	Performance of Transportation Network Under Perturbations: {{Reliability}}, Vulnerability, and Resilience	title	Gu2020
+WTCCC Crohn	Comparisons of Seven Algorithms for Pathway Analysis Using the {{WTCCC Crohn}}'s Disease Dataset	title	Gui2011
+Insights	The Effectiveness of Flood Risk Communication Strategies and the Influence of Social Networks \textemdash{} {{Insights}} from an Agent-Based Model	title	Haer2016
+What	Protein\textendash Protein Interaction Networks and Biology \textemdash{} {{What}}'s the Connection?	title	Hakes2008
+An	{{IntAct}}: {{An}} Open Source Molecular Interaction Database	title	Hermjakob2004
+IntAct	{{IntAct}}: {{An}} Open Source Molecular Interaction Database	title	Hermjakob2004
+New	High-Throughput Screening: {{New}} Technology for the 21st Century	title	Hertzberg2000
+R	Efficient Calculation of the Robustness Measure {{R}} for Complex Networks	title	Hong2017
+The	Network Pharmacology: {{The}} next Paradigm in Drug Discovery	title	Hopkins2008
+COVID-19	Resilient and Social Health Service Network Design to Reduce the Effect of {{COVID-19}} Outbreak	title	Hosseini-Motlagh2023
+Cutting	Local Paths to Global Coherence: {{Cutting}} Networks down to Size	title	Hu2014
+Syk siRNA	Effect of Locally Administered {{Syk siRNA}} on Allergen-Induced Arthritis and Asthma	title	Huang2013
+A	Resilientwireless Sensor Networks Using Topology Control: {{A}} Review	title	Huang2015
+Hermitian	Cauchy's Interlace Theorem for Eigenvalues of {{Hermitian}} Matrices	title	Hwang2004
+CRISPRiSeq	Improved Discovery of Genetic Interactions Using {{CRISPRiSeq}} across Multiple Environments	title	Jaffe2019
+SEQUOIA	{{SEQUOIA}}: Significance Enhanced Network Querying through Context-Sensitive Random Walk and Minimization of Network Conductance	title	Jeong2017
+Detection	Think Locally, Act Locally: {{Detection}} of Small, Medium-Sized, and Large Communities in Large Networks	title	Jeub2015
+A	The Robustness of Pollination Networks to the Loss of Species and Interactions: {{A}} Quantitative Approach Incorporating Pollinator Behaviour	title	Kaiser-Bunbury2010
+Major	A Review of the Literature on the Principles of Enterprise and Supply Chain Resilience: {{Major}} Findings and Directions for Future Research	title	Kamalahmadi2016
+EEG	Entropies for Detection of Epilepsy in {{EEG}}	title	Kannathal2005
+Wnt	Roles of {{Axin}} in the {{Wnt}} Signalling Pathway	title	Kikuchi1999
+Axin	Roles of {{Axin}} in the {{Wnt}} Signalling Pathway	title	Kikuchi1999
+Implications	Cancer as a Robust System: {{Implications}} for Anticancer Therapy	title	Kitano2004a
+Arabidopsis	The {{Arabidopsis}} Thaliana Chloroplast Proteome Reveals Pathway Abundance and Novel Protein Functions	title	Kleffmann2004
+p19INK4d	Phosphorylation-Induced Unfolding Regulates {{p19INK4d}} during the Human Cell Cycle	title	Kumar2018
+Boolean	Analysis of Feedback Loops and Robustness in Network Evolution Based on {{Boolean}} Models	title	Kwon2007
+Interweaving	Flow Graphs: {{Interweaving}} Dynamics and Structure	title	Lambiotte2011
+A	Robustness of Metabolic Networks: {{A}} Review of Existing Definitions	title	Larhlimi2011
+Sydney	A Standardized Mouse Model of {{Helicobacter}} Pylori Infection: {{Introducing}} the {{Sydney}} Strain	title	Lee1997
+Introducing	A Standardized Mouse Model of {{Helicobacter}} Pylori Infection: {{Introducing}} the {{Sydney}} Strain	title	Lee1997
+Helicobacter	A Standardized Mouse Model of {{Helicobacter}} Pylori Infection: {{Introducing}} the {{Sydney}} Strain	title	Lee1997
+Natural	Community Structure in Large Networks: {{Natural}} Cluster Sizes and the Absence of Large Well-Defined Clusters	title	Leskovec2009
+Confronting	Robustness: {{Confronting}} Lessons from Physics and Biology	title	Lesne2008
+Confronting	Robustness: {{Confronting}} Lessons from Physics and Biology	title	Lesne2008a
+Large-scale	Protein Interaction Networks of {{Saccharomyces}} Cerevisiae, {{Caenorhabditis}} Elegans and {{Drosophila}} Melanogaster: {{Large-scale}} Organization and Robustness	title	Li2006
+Drosophila	Protein Interaction Networks of {{Saccharomyces}} Cerevisiae, {{Caenorhabditis}} Elegans and {{Drosophila}} Melanogaster: {{Large-scale}} Organization and Robustness	title	Li2006
+Caenorhabditis	Protein Interaction Networks of {{Saccharomyces}} Cerevisiae, {{Caenorhabditis}} Elegans and {{Drosophila}} Melanogaster: {{Large-scale}} Organization and Robustness	title	Li2006
+Saccharomyces	Protein Interaction Networks of {{Saccharomyces}} Cerevisiae, {{Caenorhabditis}} Elegans and {{Drosophila}} Melanogaster: {{Large-scale}} Organization and Robustness	title	Li2006
+Degeneracy	Systematic Measures of Biological Networks {{II}}: {{Degeneracy}}, Complexity, and Robustness	title	Li2016
+II	Systematic Measures of Biological Networks {{II}}: {{Degeneracy}}, Complexity, and Robustness	title	Li2016
+Uhlenbeck	Optimal Proportional Reinsurance and Investment in a Stock Market with {{Ornstein}}\textendash{{Uhlenbeck}} Process	title	Liang2011
+Ornstein	Optimal Proportional Reinsurance and Investment in a Stock Market with {{Ornstein}}\textendash{{Uhlenbeck}} Process	title	Liang2011
+MINT	{{MINT}}, the Molecular Interaction Database: 2012 Update	title	Licata2012
+A	Clustering Structure and Logistics: {{A}} New Framework for Supply Network Analysis	title	Liu2013
+The	Cascading Failures in Coupled Networks: {{The}} Critical Role of Node-Coupling Strength across Networks	title	Liu2016b
+European	Analyzing the Multilevel Structure of the {{European}} Airport Network	title	Lordan2017
+PageRank	{{PageRank}} Centrality for Temporal Networks	title	Lv2019
+Lrp	Drug Resistance-Associated Marker {{Lrp}} for Prediction of Response to Chemotherapy and Prognoses in Advanced Ovarian Carcinoma	title	Lzquierdo1995
+Drosophila	Robustness and Modular Design of the {{Drosophila}} Segment Polarity Network	title	Ma2006
+R	A Theoretical Estimation for the Optimal Network Robustness Measure {{R}} against Malicious Node Attacks	title	Ma2015
+Insights	Distributed Robustness in Cellular Networks: {{Insights}} from Synthetic Evolved Circuits	title	Macia2008
+An	Community Resilience: {{An}} Indicator of Social Sustainability	title	Magis2010
+ESD	The Biological Property of Synthetic Evolved Digital Circuits with {{ESD}} Immunity\textendash{{Redundancy}} or Degeneracy?	title	Man2013
+Watts	Quantification of Degeneracy in {{Hodgkin}}\textendash{{Huxley}} Neurons on {{Newman}}\textendash{{Watts}} Small World Network	title	Man2016
+Newman	Quantification of Degeneracy in {{Hodgkin}}\textendash{{Huxley}} Neurons on {{Newman}}\textendash{{Watts}} Small World Network	title	Man2016
+Huxley	Quantification of Degeneracy in {{Hodgkin}}\textendash{{Huxley}} Neurons on {{Newman}}\textendash{{Watts}} Small World Network	title	Man2016
+Hodgkin	Quantification of Degeneracy in {{Hodgkin}}\textendash{{Huxley}} Neurons on {{Newman}}\textendash{{Watts}} Small World Network	title	Man2016
+Mechanisms	Robustness: {{Mechanisms}} and Consequences	title	Masel2009
+Degeneracy	Hidden in Plain View: {{Degeneracy}} in Complex Systems	title	Mason2015
+Diversity	Tell Me Something My Friends Do Not Know: {{Diversity}} Maximization in Social Networks	title	Matakos2020
+Wishart	On the Condition Number Distribution of Complex {{Wishart}} Matrices	title	Matthaiou2010
+Structure	The Missing Part of Seed Dispersal Networks: {{Structure}} and Robustness of Bat-Fruit Interactions	title	Mello2011
+Differences	The Modularity of Seed Dispersal: {{Differences}} in Structure and Robustness Between Bat\textendash and Bird\textendash Fruit Networks	title	Mello2011a
+Simple	Network Motifs: {{Simple}} Building Blocks of Complex Networks	title	Milo2002
+Western Region Kenya	Supply Chain Resilience and Service Delivery of Public Health Care Facilities in {{Western Region Kenya}}	title	Mogere2023
+Challenges	Supply Chains Robustness: {{Challenges}} and Opportunities	title	Monostori2018
+Exploring	{{BRCA1}}: {{Exploring}} the Links to Transcription	title	Monteiro2000
+BRCA1	{{BRCA1}}: {{Exploring}} the Links to Transcription	title	Monteiro2000
+Monte Carlo	Measuring the Network Robustness by {{Monte Carlo}} Estimation of Shortest Path Length Distribution	title	Morohosi2010
+RNA	Identification of {{JAK}}/{{STAT}} Signalling Components by Genome-Wide {{RNA}} Interference	title	Muller2005
+STAT	Identification of {{JAK}}/{{STAT}} Signalling Components by Genome-Wide {{RNA}} Interference	title	Muller2005
+JAK	Identification of {{JAK}}/{{STAT}} Signalling Components by Genome-Wide {{RNA}} Interference	title	Muller2005
+Uhlenbeck	Modeling Crude Oil Spot Price as an {{Ornstein}}\textendash{{Uhlenbeck}} Process	title	Ogbogbo2018
+Ornstein	Modeling Crude Oil Spot Price as an {{Ornstein}}\textendash{{Uhlenbeck}} Process	title	Ogbogbo2018
+NoC	``{{It}}'s a Small World after All'': {{NoC}} performance optimization via long-range link insertion	title	Ogras2006
+Generalizing	Node Centrality in Weighted Networks: {{Generalizing}} Degree and Shortest Paths	title	Opsahl2010
+Gaussian	On Entropy Rates of Dynamical Systems and {{Gaussian}} Processes	title	Palus1997
+Impacts	Influence of Extreme Weather and Climate Change on the Resilience of Power Systems: {{Impacts}} and Possible Mitigation Strategies	title	Panteli2015
+Emergence	Evolution of Robust Network Topologies: {{Emergence}} of Central Backbones	title	Peixoto2012
+A	{{SimWIND}}: {{A}} Geospatial Infrastructure Model for Optimizing Wind Power Generation and Transmission	title	Phillips2012
+SimWIND	{{SimWIND}}: {{A}} Geospatial Infrastructure Model for Optimizing Wind Power Generation and Transmission	title	Phillips2012
+Perspectives	Building Community Disaster Resilience: {{Perspectives}} from a Large Urban County Department of Public Health	title	Plough2013
+From	Network Pharmacology of Cancer: {{From}} Understanding of Complex Interactomes to the Design of Multi-Target Specific Therapeutics from Nature	title	Poornima2016
+A	The Tandem Affinity Purification ({{TAP}}) Method: {{A}} General Procedure of Protein Complex Purification	title	Puig2001
+TAP	The Tandem Affinity Purification ({{TAP}}) Method: {{A}} General Procedure of Protein Complex Purification	title	Puig2001
+A	Laplacian Centrality: {{A}} New Centrality Measure for Weighted Networks	title	Qi2012
+Comparison	Interrogation of Genome-Wide Networks in Biology: {{Comparison}} of Knowledge-Based and Statistical Methods	title	Ravichandran2019
+Gibbs	Thermodynamic Measures of Cancer: {{Gibbs}} Free Energy and Entropy of Protein\textendash Protein Interactions	title	Rietman2016
+Uhlenbeck	Modeling Gene Expression Evolution with an Extended {{Ornstein}}\textendash{{Uhlenbeck}} Process Accounting for within-Species Variation	title	Rohlfs2013
+Ornstein	Modeling Gene Expression Evolution with an Extended {{Ornstein}}\textendash{{Uhlenbeck}} Process Accounting for within-Species Variation	title	Rohlfs2013
+European	Topological Vulnerability of the {{European}} Power Grid Under Errors and Attacks	title	Rosas-Casals2007
+A	Using Interdependency Matrices to Mitigate Targeted Attacks on Interdependent Networks: {{A}} Case Study Involving a Power Grid and Backbone Telecommunications Networks	title	Rueda2017
+Australian	A Real Options Analysis of {{Australian}} Wheat Production Under Climate Change	title	Sanderson2016
+Monte Carlo	Computation of the {{Kolmogorov}}\textendash{{Sinai}} Entropy Using Statistitical Mechanics: {{Application}} of an Exchange {{Monte Carlo}} Method	title	Sasa2006
+Application	Computation of the {{Kolmogorov}}\textendash{{Sinai}} Entropy Using Statistitical Mechanics: {{Application}} of an Exchange {{Monte Carlo}} Method	title	Sasa2006
+Sinai	Computation of the {{Kolmogorov}}\textendash{{Sinai}} Entropy Using Statistitical Mechanics: {{Application}} of an Exchange {{Monte Carlo}} Method	title	Sasa2006
+Kolmogorov	Computation of the {{Kolmogorov}}\textendash{{Sinai}} Entropy Using Statistitical Mechanics: {{Application}} of an Exchange {{Monte Carlo}} Method	title	Sasa2006
+Integrating	{{HIPPIE}}: {{Integrating}} Protein Interaction Networks with Experiment Based Quality Scores	title	Schaefer2012
+HIPPIE	{{HIPPIE}}: {{Integrating}} Protein Interaction Networks with Experiment Based Quality Scores	title	Schaefer2012
+A	Network Robustness Index: {{A}} New Method for Identifying Critical Links and Evaluating the Performance of Transportation Networks	title	Scott2006
+Percolation	Clustering in Complex Networks. {{II}}. {{Percolation}} Properties	title	Serrano2006
+II	Clustering in Complex Networks. {{II}}. {{Percolation}} Properties	title	Serrano2006
+Estrada	Perturbation Results for the {{Estrada}} Index in Weighted Networks	title	Shang2011
+Estrada	Random Lifts of Graphs: {{Network}} Robustness Based on the {{Estrada}} Index	title	Shang2012
+Network	Random Lifts of Graphs: {{Network}} Robustness Based on the {{Estrada}} Index	title	Shang2012
+{\emph{Escherichia coli	Network Motifs in the Transcriptional Regulation Network of {{{\emph{Escherichia coli}}}}	title	Shen-Orr2002
+A	{{QPath}}: {{A}} Method for Querying Pathways in a Protein-Protein Interaction Network	title	Shlomi2006
+QPath	{{QPath}}: {{A}} Method for Querying Pathways in a Protein-Protein Interaction Network	title	Shlomi2006
+Nodes	Structural Effects of Network Sampling Coverage {{I}}: {{Nodes}} Missing at Random	title	Smith2013
+I	Structural Effects of Network Sampling Coverage {{I}}: {{Nodes}} Missing at Random	title	Smith2013
+European	Robustness of the {{European}} Power Grids Under Intentional Attack	title	Sole2008
+Relating	Theoretical Neuroanatomy: {{Relating}} Anatomical and Functional Connectivity in Graphs and Cortical Connection Matrices	title	Sporns2000
+A	A Human Protein-Protein Interaction Network: {{A}} Resource for Annotating the Proteome	title	Stelzl2005
+Sampling	Subnets of Scale-Free Networks Are Not Scale-Free: {{Sampling}} Properties of Networks	title	Stumpf2005
+A	Robustness Analysis Metrics for Worldwide Airport Network: {{A}} Comprehensive Study	title	Sun2017
+The	Dynamical Robustness in Complex Networks: {{The}} Crucial Role of Low-Degree Nodes	title	Tanaka2012
+From	Network Pharmacology Strategies toward Multi-Target Anticancer Therapies: {{From}} Computational Models to Experimental Design Principles	title	Tang2014
+Insights	Critical Nodes in Signalling Pathways: {{Insights}} into Insulin Action	title	Taniguchi2006
+A	Signalling Entropy: {{A}} Novel Network-Theoretical Framework for Systems Analysis and Interpretation of Functional Omic Data	title	Teschendorff2014
+Integrating	Network, Degeneracy and Bow Tie. {{Integrating}} Paradigms and Architectures to Grasp the Complexity of the Immune System	title	Tieri2010
+The	Sustainability and Community Resilience: {{The}} Holy Grail of Hazards Planning?	title	Tobin1999
+Relating	A Measure for Brain Complexity: {{Relating}} Functional Segregation and Integration in the Nervous System	title	Tononi1994
+Definition	Supply Chain Resilience: {{Definition}}, Review and Theoretical Foundations for Further Study	title	Tukamuhabwa2015
+Brownian	On the Theory of the {{Brownian}} Motion	title	Uhlenbeck:1930zz
+A	Stability, Robustness, Vulnerability and Resilience of Agricultural Systems. {{A}} Review	title	Urruty2016
+A	{{TheCellMap.org}}: {{A}} Web-Accessible Database for Visualizing and Mining the Global Yeast Genetic Interaction Network	title	Usaj2017
+TheCellMap.org	{{TheCellMap.org}}: {{A}} Web-Accessible Database for Visualizing and Mining the Global Yeast Genetic Interaction Network	title	Usaj2017
+Robustness	A Simple Stochastic Model for Complex Coextinctions in Mutualistic Networks: {{Robustness}} Decreases with Connectance	title	Vieira2015
+Quick	{{QRE}}: {{Quick}} Robustness Estimation for Large Complex Networks	title	Wandelt2018
+QRE	{{QRE}}: {{Quick}} Robustness Estimation for Large Complex Networks	title	Wandelt2018
+Robustness	Potential Landscape and Flux Framework of Nonequilibrium Networks: {{Robustness}}, Dissipation, and Coherence of Biochemical Oscillations	title	Wang2008a
+US	Cascade-Based Attack Vulnerability on the {{US}} Power Grid	title	Wang2009a
+HDACs	Genome-Wide Mapping of {{HATs}} and {{HDACs}} Reveals Distinct Functions in Active and Inactive Genes	title	Wang2009b
+HATs	Genome-Wide Mapping of {{HATs}} and {{HDACs}} Reveals Distinct Functions in Active and Inactive Genes	title	Wang2009b
+United States	Robustness of the Western {{United States}} Power Grid Under Edge Attack Strategies Due to Cascading Failures	title	Wang2011
+Influences	Cavity-Based Robustness Analysis of Interdependent Networks: {{Influences}} of Intranetwork and Internetwork Degree-Degree Correlations	title	Watanabe2014
+Robustness	Extended Analyses of the {{Wnt}}/$\beta$-Catenin Pathway: {{Robustness}} and Oscillatory Behaviour	title	Wawra2007
+Wnt	Extended Analyses of the {{Wnt}}/$\beta$-Catenin Pathway: {{Robustness}} and Oscillatory Behaviour	title	Wawra2007
+A	{{FANMOD}}: {{A}} Tool for Fast Network Motif Detection	title	Wernicke06
+FANMOD	{{FANMOD}}: {{A}} Tool for Fast Network Motif Detection	title	Wernicke06
+A	Degeneracy: {{A}} Design Principle for Achieving Robustness and Evolvability	title	Whitacre2010
+A	Networked Buffering: {{A}} Basic Mechanism for Distributed Robustness in Complex Adaptive Systems	title	Whitacre2010a
+A	Degeneracy: {{A}} Link Between Evolvability, Robustness and Complexity in Biological Systems	title	Whitacre2010b
+Paradigms	Biological Robustness: {{Paradigms}}, Mechanisms, and Systems Principles	title	Whitacre2012
+Reachability	Spatio-Temporal Networks: {{Reachability}}, Centrality and Robustness	title	Williams2016
+Relating	Metabolic Network Destruction: {{Relating}} Topology to Robustness	title	Winterbach2011
+Alzheimer	Differential Network Analyses of {{Alzheimer}}'s Disease Identify Early Events in {{Alzheimer}}'s Disease Pathology	title	Xia2014
+Alzheimer	Differential Network Analyses of {{Alzheimer}}'s Disease Identify Early Events in {{Alzheimer}}'s Disease Pathology	title	Xia2014
+Quantifying	Viral Conductance: {{Quantifying}} the Robustness of Networks with Respect to Spread of Epidemics	title	Youssef2011
+Properties	Elementary Flux Modes in a Nutshell: {{Properties}}, Calculation and Applications	title	Zanghellini2013
+Water	Modeling Complexity in Engineered Infrastructure System: {{Water}} Distribution Network as an Example	title	Zeng2017
+D	Research on Robustness of {{R}}\&{{D}} Network Under Cascading Propagation of Risk with Gray Attack Information	title	Zhang2013c
+R	Research on Robustness of {{R}}\&{{D}} Network Under Cascading Propagation of Risk with Gray Attack Information	title	Zhang2013c
+Implication	Network Robustness: {{Implication}}, Formulization and Exploitation	title	Zhang2016a
+AS-level Internet	Redundancy and Robustness of {{AS-level Internet}} Topology and Its Models	title	Zhou2004
+Reexamining	Why Do Hubs in the Yeast Protein Interaction Network Tend to Be Essential: {{Reexamining}} the Connection Between the Network Topology and Essentiality	title	Zotenko2008
+A	Supply Chain Resilience in the {{Colombian}} Defense Sector before and during the {{COVID-19}} Pandemic: {{A}} Comparative Study	title	cabrera2023supply
+COVID-19	Supply Chain Resilience in the {{Colombian}} Defense Sector before and during the {{COVID-19}} Pandemic: {{A}} Comparative Study	title	cabrera2023supply
+Colombian	Supply Chain Resilience in the {{Colombian}} Defense Sector before and during the {{COVID-19}} Pandemic: {{A}} Comparative Study	title	cabrera2023supply
+A	Systemic Risk: {{A}} Survey	title	deBandt2000
+COVID-19	Cascading Failures and Resilience Optimization of Hospital Infrastructure Systems against the {{COVID-19}}	title	dui2023cascading
+An	Modeling the Resilience of Power Distribution Systems Subjected to Extreme Winds Considering Tree Failures: {{An}} Integrated Framework	title	hou2023modeling
+A	Expanding Fundamental Boundaries Between Resilience and Survivability in Systems Engineering: {{A}} Literature Review	title	martinez2023expanding
+A	Reliability and Robustness Assessment of Highway Networks Under Multi-Hazard Scenarios: {{A}} Case Study in Xinjiang, China	title	zhu2023reliability
+Proof	{Factors and Factorizations of Graphs: {{Proof}} Techniques in Factor Theory}	title	Akiyama2011
+Graph Theory	{Modern {{Graph Theory}}}	title	Bollobas2013
+Methods	{Biomolecular Networks: {{Methods}} and Applications in Systems Biology}	title	Chen2009
+Structure	{Complex Networks: {{Structure}}, Robustness and Function}	title	Cohen2010
+The	{Linear Control Theory: {{The}} State Space Approach}	title	Fairman1998
+An	{Lie Groups, Lie Algebras, and Representations: {{An}} Elementary Introduction}	title	Hall2015
+A	{Numerical Analysis: {{A}} Second Course}	title	Ortega1990
+Linking	{Ecological Networks: {{Linking}} Structure to Dynamics in Food Webs}	title	Pascual2006
+Models	{System Reliability Theory: {{Models}}, Statistical Methods, and Applications}	title	Rausand2004
+Algorithms	{Graphs: {{Theory}} and {{Algorithms}}}	title	Thulasiraman2011
+Theory	{Graphs: {{Theory}} and {{Algorithms}}}	title	Thulasiraman2011
+Complex Networks	{Graph {{Theory}} and {{Complex Networks}}}	title	VanSteen2010
+Theory	{Graph {{Theory}} and {{Complex Networks}}}	title	VanSteen2010
+Applications	Social {{Network Analysis}}: {{Methods}} and {{Applications}}	title	faust1994
+Methods	Social {{Network Analysis}}: {{Methods}} and {{Applications}}	title	faust1994
+Network Analysis	Social {{Network Analysis}}: {{Methods}} and {{Applications}}	title	faust1994
+Structural Properties	{Multiplex {{Networks}}: {{Basic Formalism}} and {{Structural Properties}}}	booktitle	Cozzo2018
+Basic Formalism	{Multiplex {{Networks}}: {{Basic Formalism}} and {{Structural Properties}}}	booktitle	Cozzo2018
+Networks	{Multiplex {{Networks}}: {{Basic Formalism}} and {{Structural Properties}}}	booktitle	Cozzo2018
+Software	{Dependable Systems: {{Software}}, Computing, Networks}	booktitle	Erlebach2006
+SODA	{Proceedings of the 2012  {{Annual ACM--SIAM Symposium}} on {{Discrete Algorithms}} ({{SODA}})}	booktitle	Giakkoupis2012
+Discrete Algorithms	{Proceedings of the 2012  {{Annual ACM--SIAM Symposium}} on {{Discrete Algorithms}} ({{SODA}})}	booktitle	Giakkoupis2012
+Annual ACM--SIAM Symposium	{Proceedings of the 2012  {{Annual ACM--SIAM Symposium}} on {{Discrete Algorithms}} ({{SODA}})}	booktitle	Giakkoupis2012
+P450	Electron Transfer Proteins of Cytochrome {{P450}} Systems	title	Hanukoglu1996
+Applications	{Algebraic Topology: {{Applications}} and New Directions}	booktitle	Kahle2014
+A	Topology of Random Simplicial Complexes: {{A}} Survey	title	Kahle2014
+A	The Robustness of Musical Language: {{A}} Perspective from Complex Systems Theory	title	Keller2018
+Application	Extreme Eigenvalues of {{Wishart}} Matrices: {{Application}} to Entangled Bipartite System	title	Majumdar2010
+Wishart	Extreme Eigenvalues of {{Wishart}} Matrices: {{Application}} to Entangled Bipartite System	title	Majumdar2010
+Laplacian	The {{Laplacian}} Spectrum of Graphs	title	Mohar1991
+A	Measurements of Financial Contagion: {{A}} Primary Review from the Perspective of Structural Break	title	Pei2017
+A	Nonlinearity + Networks: {{A}} 2020 Vision	title	Porter2020
+SODA	{Proceedings of the 2011 {{Annual ACM--SIAM Symposium}} on {{Discrete Algorithms}} ({{SODA}})}	booktitle	Sauerwald2011
+Discrete Algorithms	{Proceedings of the 2011 {{Annual ACM--SIAM Symposium}} on {{Discrete Algorithms}} ({{SODA}})}	booktitle	Sauerwald2011
+Annual ACM--SIAM Symposium	{Proceedings of the 2011 {{Annual ACM--SIAM Symposium}} on {{Discrete Algorithms}} ({{SODA}})}	booktitle	Sauerwald2011
+On	Information Theory of Complex Networks: {{On}} Evolution and Architectural Constraints	title	Sole2004
+Network	Drug Molecules and Biology: {{Network}} and Systems Aspects	title	Young2012
+RNDM	{2016 8th International Workshop on Resilient Networks Design and Modeling ({{RNDM}})}	booktitle	Alenazi2016
+Parallelism	{Proceedings of the Sixteenth Annual {{ACM}} Symposium on {{Parallelism}} in Algorithms and Architectures}	booktitle	Bagchi2004
+ACM	{Proceedings of the Sixteenth Annual {{ACM}} Symposium on {{Parallelism}} in Algorithms and Architectures}	booktitle	Bagchi2004
+Chinese Control Conference	{Proceedings of the 48h {{IEEE Conference}} on {{Decision}} and {{Control}} ({{CDC}}) Held Jointly with 2009 28th {{Chinese Control Conference}}}	booktitle	Baras2009
+CDC	{Proceedings of the 48h {{IEEE Conference}} on {{Decision}} and {{Control}} ({{CDC}}) Held Jointly with 2009 28th {{Chinese Control Conference}}}	booktitle	Baras2009
+Control	{Proceedings of the 48h {{IEEE Conference}} on {{Decision}} and {{Control}} ({{CDC}}) Held Jointly with 2009 28th {{Chinese Control Conference}}}	booktitle	Baras2009
+Decision	{Proceedings of the 48h {{IEEE Conference}} on {{Decision}} and {{Control}} ({{CDC}}) Held Jointly with 2009 28th {{Chinese Control Conference}}}	booktitle	Baras2009
+IEEE Conference	{Proceedings of the 48h {{IEEE Conference}} on {{Decision}} and {{Control}} ({{CDC}}) Held Jointly with 2009 28th {{Chinese Control Conference}}}	booktitle	Baras2009
+{IEEE INFOCOM	{{{IEEE INFOCOM}} Conference on Computer Communications}	booktitle	Bernstein2014
+Analysis	Power Grid Vulnerability to Geographically Correlated Failures \textemdash{} {{Analysis}} and Control Implications	title	Bernstein2014
+Comparative	Robustness of Social Networks: {{Comparative}} Results Based on Distance Distributions	title	Boldi2011
+{MILCOM	{{{MILCOM}} Military Communications Conference}	booktitle	Bradonjic2011
+WECC	Validating {{OPA}} with {{WECC}} Data	title	Carreras2013
+OPA	Validating {{OPA}} with {{WECC}} Data	title	Carreras2013
+DRCN	{2013 9th International Conference on the Design of Reliable Communication Networks ({{DRCN}})}	booktitle	Cetinkaya2013
+SIAM	{Proceedings of the 2014 {{SIAM}} International Conference on Data Mining}	booktitle	Chan2014
+Manipulating	Make It or Break It: {{Manipulating}} Robustness in Large Networks	title	Chan2014
+GLOBECOM	{2015 {{IEEE}} Global Communications Conference ({{GLOBECOM}})}	booktitle	Chattopadhyay2015
+IEEE	{2015 {{IEEE}} Global Communications Conference ({{GLOBECOM}})}	booktitle	Chattopadhyay2015
+ACM	{Proceedings of the 41st Annual {{ACM}} Symposium on Theory of Computing}	booktitle	Clarkson2009
+Computing	{Proceedings of the 3rd Annual {{ACM Symposium}} on {{Theory}} of {{Computing}}}	booktitle	Cook1971
+Theory	{Proceedings of the 3rd Annual {{ACM Symposium}} on {{Theory}} of {{Computing}}}	booktitle	Cook1971
+ACM Symposium	{Proceedings of the 3rd Annual {{ACM Symposium}} on {{Theory}} of {{Computing}}}	booktitle	Cook1971
+ICCC	{2016 2nd {{IEEE}} International Conference on Computer and Communications ({{ICCC}})}	booktitle	Feng2016
+IEEE	{2016 2nd {{IEEE}} International Conference on Computer and Communications ({{ICCC}})}	booktitle	Feng2016
+IEEE	{2011 Proceedings of {{IEEE}} Southeastcon}	booktitle	Feyessa2011
+Annual ACM Web Science Conference	{Proceedings of the 5th {{Annual ACM Web Science Conference}}}	booktitle	Gao2013
+China	Topological Vulnerability of Subway Networks in {{China}}	title	Han2009
+{ITM	{{{ITM}} Web of Conferences}	booktitle	Hao2016
+Web Graph	{Algorithms and {{Models}} for the {{Web Graph}}}	booktitle	Hasheminezhad2023
+Models	{Algorithms and {{Models}} for the {{Web Graph}}}	booktitle	Hasheminezhad2023
+An	The Myth of the Robust-Yet-Fragile Nature of Scale-Free Networks: {{An}} Empirical Analysis	title	Hasheminezhad2023
+ATRF	{Australasian Transport Research Forum ({{ATRF}}), 36th, 2013, Brisbane, Queensland, Australia}	booktitle	Hossain2013
+A	Australian Airport Network Robustness Analysis: {{A}} Complex Network Approach	title	Hossain2013
+Economics	{Proceedings of the Fifteenth {{ACM}} Conference on {{Economics}} and Computation}	booktitle	Jackson2014
+ACM	{Proceedings of the Fifteenth {{ACM}} Conference on {{Economics}} and Computation}	booktitle	Jackson2014
+The	Robustness of Networks against Viruses: {{The}} Role of the Spectral Radius	title	Jamakovic2006
+IEEE	{15th {{IEEE}} International Conference on Networks}	booktitle	Jamakovic2007
+EuroNGI	{3rd {{EuroNGI}} Conference on next Generation Internet Networks}	booktitle	Jamakovic2007a
+{IEEE	{{{IEEE}} Network Science Workshop}	booktitle	Kapoor2013
+COMPSAC	{2017 {{IEEE}} 41st Annual Computer Software and Applications Conference ({{COMPSAC}})}	booktitle	Kazawa2017
+IEEE	{2017 {{IEEE}} 41st Annual Computer Software and Applications Conference ({{COMPSAC}})}	booktitle	Kazawa2017
+ISIT	{{{IEEE}} International Symposium on Information Theory ({{ISIT}})}	booktitle	Kyrillidis2014
+{IEEE	{{{IEEE}} International Symposium on Information Theory ({{ISIT}})}	booktitle	Kyrillidis2014
+Security	{Decision and {{Game Theory}} for {{Security}}}	booktitle	Laszka2012
+Game Theory	{Decision and {{Game Theory}} for {{Security}}}	booktitle	Laszka2012
+An	Linear Loss Function for the Network Blocking Game: {{An}} Efficient Model for Measuring Network Robustness and Link Criticality	title	Laszka2012
+High Confidence Networked Systems	{Proceedings of the 1st International Conference on {{High Confidence Networked Systems}}}	booktitle	LeBlanc2012
+ACM SIGKDD	{Proceedings of the 19th {{ACM SIGKDD}} International Conference on Knowledge Discovery and Data Mining}	booktitle	Liberty2013
+Proceedings	{36th Annual Hawaii International Conference on System Sciences, 2003. {{Proceedings}} of The}	booktitle	Little2003
+Observations	Toward More Robust Infrastructure: {{Observations}} on Improving the Resilience and Reliability of Critical Systems	title	Little2003
+ACC	{American Control Conference ({{ACC}})}	booktitle	Mackin2017
+RNDM	{2018 10th {{International Workshop}} on {{Resilient Networks Design}} and {{Modeling}} ({{RNDM}})}	booktitle	Marzo2018
+Modeling	{2018 10th {{International Workshop}} on {{Resilient Networks Design}} and {{Modeling}} ({{RNDM}})}	booktitle	Marzo2018
+Resilient Networks Design	{2018 10th {{International Workshop}} on {{Resilient Networks Design}} and {{Modeling}} ({{RNDM}})}	booktitle	Marzo2018
+International Workshop	{2018 10th {{International Workshop}} on {{Resilient Networks Design}} and {{Modeling}} ({{RNDM}})}	booktitle	Marzo2018
+IEEE INFOCOM	{Proceedings {{IEEE INFOCOM}}}	booktitle	Neumayer2010
+GLOBECOM	{2013 {{IEEE}} Global Communications Conference ({{GLOBECOM}})}	booktitle	Parandehgheibi2013
+IEEE	{2013 {{IEEE}} Global Communications Conference ({{GLOBECOM}})}	booktitle	Parandehgheibi2013
+The	Robustness of Interdependent Networks: {{The}} Case of Communication Networks and the Power Grid	title	Parandehgheibi2013
+DRCN	{2015 11th International Conference on the Design of Reliable Communication Networks ({{DRCN}})}	booktitle	Pinnaka2015
+Data Mining	{Advances in {{Knowledge Discovery}} and {{Data Mining}}}	booktitle	Pu2018
+Knowledge Discovery	{Advances in {{Knowledge Discovery}} and {{Data Mining}}}	booktitle	Pu2018
+PPI	Prediction of Essential Proteins by Integration of {{PPI}} Network Topology and Protein Complexes Information	title	Ren2011
+ACM IKDD	{Proceedings of the 2nd {{ACM IKDD}} Conference on Data Sciences}	booktitle	Roy2015
+FOCS	{47th Annual {{IEEE}} Symposium on Foundations of Computer Science ({{FOCS}})}	booktitle	Sarlos2006
+IEEE	{47th Annual {{IEEE}} Symposium on Foundations of Computer Science ({{FOCS}})}	booktitle	Sarlos2006
+Proceedings IEEE INFOCOM Workshops	{2012 {{Proceedings IEEE INFOCOM Workshops}}}	booktitle	Sarma2012
+IJCNN	{2020 {{International Joint Conference}} on {{Neural Networks}} ({{IJCNN}})}	booktitle	Schuman2020
+Neural Networks	{2020 {{International Joint Conference}} on {{Neural Networks}} ({{IJCNN}})}	booktitle	Schuman2020
+International Joint Conference	{2020 {{International Joint Conference}} on {{Neural Networks}} ({{IJCNN}})}	booktitle	Schuman2020
+Applications	{2013 {{Proceedings}} of the {{Conference}} on {{Control}} and Its {{Applications}}}	booktitle	Siami2013
+Control	{2013 {{Proceedings}} of the {{Conference}} on {{Control}} and Its {{Applications}}}	booktitle	Siami2013
+Conference	{2013 {{Proceedings}} of the {{Conference}} on {{Control}} and Its {{Applications}}}	booktitle	Siami2013
+Proceedings	{2013 {{Proceedings}} of the {{Conference}} on {{Control}} and Its {{Applications}}}	booktitle	Siami2013
+IEEE	{52nd {{IEEE}} Conference on Decision and Control}	booktitle	Siami2013a
+IEEE	{53rd {{IEEE}} Conference on Decision and Control}	booktitle	Siami2014
+IEEE	{48th Annual {{IEEE}} Symposium on Foundations of Computer Science}	booktitle	Spielman2007
+MAMA	{Sigmetrics Workshop on MAthematical performance Modeling and Analysis {{MAMA}}}	booktitle	Tizghadam2015
+CDC	{2017 {{IEEE}} 56th {{Annual Conference}} on {{Decision}} and {{Control}} ({{CDC}})}	booktitle	Usevitch2017
+Control	{2017 {{IEEE}} 56th {{Annual Conference}} on {{Decision}} and {{Control}} ({{CDC}})}	booktitle	Usevitch2017
+Decision	{2017 {{IEEE}} 56th {{Annual Conference}} on {{Decision}} and {{Control}} ({{CDC}})}	booktitle	Usevitch2017
+Annual Conference	{2017 {{IEEE}} 56th {{Annual Conference}} on {{Decision}} and {{Control}} ({{CDC}})}	booktitle	Usevitch2017
+IEEE	{2017 {{IEEE}} 56th {{Annual Conference}} on {{Decision}} and {{Control}} ({{CDC}})}	booktitle	Usevitch2017
+IEEE	{2005 {{IEEE}} International Conference on Systems, Man and Cybernetics}	booktitle	VanMieghem2005
+ICASSP	{{{ICASSP}} 2023 - 2023 {{IEEE International Conference}} on {{Acoustics}}, {{Speech}} and {{Signal Processing}} ({{ICASSP}})}	booktitle	Wang2023
+Signal Processing	{{{ICASSP}} 2023 - 2023 {{IEEE International Conference}} on {{Acoustics}}, {{Speech}} and {{Signal Processing}} ({{ICASSP}})}	booktitle	Wang2023
+Speech	{{{ICASSP}} 2023 - 2023 {{IEEE International Conference}} on {{Acoustics}}, {{Speech}} and {{Signal Processing}} ({{ICASSP}})}	booktitle	Wang2023
+Acoustics	{{{ICASSP}} 2023 - 2023 {{IEEE International Conference}} on {{Acoustics}}, {{Speech}} and {{Signal Processing}} ({{ICASSP}})}	booktitle	Wang2023
+IEEE International Conference	{{{ICASSP}} 2023 - 2023 {{IEEE International Conference}} on {{Acoustics}}, {{Speech}} and {{Signal Processing}} ({{ICASSP}})}	booktitle	Wang2023
+{ICASSP	{{{ICASSP}} 2023 - 2023 {{IEEE International Conference}} on {{Acoustics}}, {{Speech}} and {{Signal Processing}} ({{ICASSP}})}	booktitle	Wang2023
+Internet	Spectral Measure of Robustness for {{Internet}} Topology	title	Wu2010a
+COMPSAC	{2019 {{IEEE}} 43rd Annual Computer Software and Applications Conference ({{COMPSAC}})}	booktitle	Yamashita2019
+IEEE	{2019 {{IEEE}} 43rd Annual Computer Software and Applications Conference ({{COMPSAC}})}	booktitle	Yamashita2019
+ACC	{2012 {{American Control Conference}} ({{ACC}})}	booktitle	Zhang2012
+American Control Conference	{2012 {{American Control Conference}} ({{ACC}})}	booktitle	Zhang2012
+ICUMT	{5th International Congress on Ultra Modern Telecommunications and Control Systems and Workshops ({{ICUMT}})}	booktitle	Zhang2013
+CCBD	{2015 {{International Conference}} on {{Cloud Computing}} and {{Big Data}} ({{CCBD}})}	booktitle	Zhang2015b
+Big Data	{2015 {{International Conference}} on {{Cloud Computing}} and {{Big Data}} ({{CCBD}})}	booktitle	Zhang2015b
+Cloud Computing	{2015 {{International Conference}} on {{Cloud Computing}} and {{Big Data}} ({{CCBD}})}	booktitle	Zhang2015b
+International Conference	{2015 {{International Conference}} on {{Cloud Computing}} and {{Big Data}} ({{CCBD}})}	booktitle	Zhang2015b
+ISI	{2015 {{IEEE}} International Conference on Intelligence and Security Informatics ({{ISI}})}	booktitle	Zheng2015
+IEEE	{2015 {{IEEE}} International Conference on Intelligence and Security Informatics ({{ISI}})}	booktitle	Zheng2015
+ICBK	{2017 {{IEEE International Conference}} on {{Big Knowledge}} ({{ICBK}})}	booktitle	Zheng2017
+Big Knowledge	{2017 {{IEEE International Conference}} on {{Big Knowledge}} ({{ICBK}})}	booktitle	Zheng2017
+IEEE International Conference	{2017 {{IEEE International Conference}} on {{Big Knowledge}} ({{ICBK}})}	booktitle	Zheng2017
+Design	{{BMNR}}: {{Design}} and Implementation a Benchmark for Metrics of Network Robustness	title	Zheng2017
+BMNR	{{BMNR}}: {{Design}} and Implementation a Benchmark for Metrics of Network Robustness	title	Zheng2017
+A	Network Entropy: {{A}} System-Theoretic Perspective	title	deBadyn2015
+Conference	{Journal of Physics: {{Conference}} Series}	booktitle	dou2023resilience
+Frobenius	Notes on the {{Perron}}\textendash{{Frobenius}} Theory of Nonnegative Matrices	title	Boyle2015
+Perron	Notes on the {{Perron}}\textendash{{Frobenius}} Theory of Nonnegative Matrices	title	Boyle2015
+II	36-754, Advanced Probability {{II}} or Almost None of Stochastic Processes	title	Shalizi2006

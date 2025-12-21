@@ -1,0 +1,20 @@
+phrase	field_content	field_name	entry_key
+microRNAs	Evidence for the Relationship Between the Regulatory Effects of {{microRNAs}} and Attack Robustness of Biological Networks	title	Ahmadi2015
+PathFinder	{{PathFinder}}: {{Mining}} Signal Transduction Pathway Segments from Protein-Protein Interaction Networks	title	Bebek2007
+BioGRID	The {{BioGRID}} Interaction Database: 2015 Update	title	Chatr-Aryamontri2015
+PUFs	An Approach to Function Annotation for Proteins of Unknown Function ({{PUFs}}) in the Transcriptome of {{Indian}} Mulberry	title	Dhanyalakshmi2016
+DomiRank	{{DomiRank}} Centrality: Revealing Structural Fragility of Complex Networks via Node Dominance	title	Engsig2023
+PageRank	{{PageRank}} beyond the {W}eb	title	Gleich2015
+IntAct	{{IntAct}}: {{An}} Open Source Molecular Interaction Database	title	Hermjakob2004
+Syk siRNA	Effect of Locally Administered {{Syk siRNA}} on Allergen-Induced Arthritis and Asthma	title	Huang2013
+CRISPRiSeq	Improved Discovery of Genetic Interactions Using {{CRISPRiSeq}} across Multiple Environments	title	Jaffe2019
+p19INK4d	Phosphorylation-Induced Unfolding Regulates {{p19INK4d}} during the Human Cell Cycle	title	Kumar2018
+PageRank	{{PageRank}} Centrality for Temporal Networks	title	Lv2019
+SimWIND	{{SimWIND}}: {{A}} Geospatial Infrastructure Model for Optimizing Wind Power Generation and Transmission	title	Phillips2012
+{\emph{Escherichia coli	Network Motifs in the Transcriptional Regulation Network of {{{\emph{Escherichia coli}}}}	title	Shen-Orr2002
+QPath	{{QPath}}: {{A}} Method for Querying Pathways in a Protein-Protein Interaction Network	title	Shlomi2006
+TheCellMap.org	{{TheCellMap.org}}: {{A}} Web-Accessible Database for Visualizing and Mining the Global Yeast Genetic Interaction Network	title	Usaj2017
+HDACs	Genome-Wide Mapping of {{HATs}} and {{HDACs}} Reveals Distinct Functions in Active and Inactive Genes	title	Wang2009b
+HATs	Genome-Wide Mapping of {{HATs}} and {{HDACs}} Reveals Distinct Functions in Active and Inactive Genes	title	Wang2009b
+AS-level Internet	Redundancy and Robustness of {{AS-level Internet}} Topology and Its Models	title	Zhou2004
+EuroNGI	{3rd {{EuroNGI}} Conference on next Generation Internet Networks}	booktitle	Jamakovic2007a
