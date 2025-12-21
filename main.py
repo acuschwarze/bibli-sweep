@@ -1,5 +1,5 @@
 import os, sys, time, warnings
-import re, csv
+import re, csv, json
 import argparse, logging, requests
 import bibtexparser
 from typing import List, Tuple, Set, Optional, Dict
@@ -299,40 +299,8 @@ class Bibliography():
 
 class BibliographyEntry(Dict[str,str]):
 
-    requirements = {
-        'article': {
-            'necessary': {'author', 'journal', 'title', 'year'},
-            'optional': {'archiveprefix', 'doi', 'eprint', 'month', 'number', 'pages', 'volume'},
-            'unnecessary': {'abstract', 'arxiv', 'arxivid', 'address', 'copyright', 'issn', 
-                            'langid',  'publisher', 'shorttitle', 'url', 'urldate'}
-        },
-        'book': {
-            'necessary': {'address', 'author', 'publisher', 'title', 'year'},
-            'optional': {'edition', 'isbn', 'issn'},
-            'unnecessary': {'abstract', 'doi', 'langid', 'url', 'urldate', 'month', 'number', 'pages'}
-        },
-        'inbook': {
-            'necessary': {'address', 'author', 'booktitle', 'editor', 'publisher', 'title', 'year'},
-            'optional': {'isbn', 'issn', 'month', 'number', 'pages'},
-            'unnecessary': {'abstract', 'doi', 'langid', 'url', 'urldate'}
-        },
-        'incollection': {
-            'necessary': {'address', 'author', 'booktitle', 'editor', 'publisher', 'title', 'year'},
-            'optional': {'doi', 'isbn', 'issn', 'month', 'number', 'pages'},
-            'unnecessary': {'abstract', 'langid', 'url', 'urldate'}
-        },
-        'inproceedings': {
-            'necessary': {'address', 'author', 'booktitle', 'publisher', 'title', 'year'},
-            'optional': {'doi', 'editor', 'isbn', 'issn', 'month', 'number', 'pages'},
-            'unnecessary': {'abstract', 'langid', 'url', 'urldate'}
-        },
-        'misc': {
-            'necessary': {'title', 'url', 'urldate'},
-            'optional': {'author', 'doi', 'editor', 'howpublished', 'month', 
-                         'note', 'pages', 'publisher', 'year'},
-            'unnecessary': {'abstract'}  
-        }
-    }
+    with open('entry-requirements.json', 'r') as file:
+        requirements = json.load(file)
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
